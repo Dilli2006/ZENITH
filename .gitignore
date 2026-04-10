@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.DS_Store
+dist/
+*.log
+
+# Database
+zenith_erp.db
+
+# Env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/server.log
+backend/__pycache__/
+backend/venv/
+*.db
