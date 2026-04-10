@@ -1,6 +1,6 @@
 import { authService, User } from "./auth";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001/api";
+const API_URL = import.meta.env.VITE_API_URL || "https://zenith-procurement-erp.vercel.app/api";
 
 function getAuthHeaders(): HeadersInit {
   const token = localStorage.getItem("zenith_token");
