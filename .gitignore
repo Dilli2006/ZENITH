@@ -18,3 +18,5 @@ backend/server.log
 backend/__pycache__/
 backend/venv/
 *.db
+
+.vercel

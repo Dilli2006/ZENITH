@@ -16,6 +16,7 @@ import { Finance } from "./pages/company/finance";
 import { ProcurementHealth } from "./pages/company/health";
 import { CompanyAITools } from "./pages/company/ai-tools";
 import { StockSettings } from "./pages/company/stock-settings";
+import { AgentDashboard } from "./pages/company/agent";
 import { VendorDashboard } from "./pages/vendor/dashboard";
 import { VendorRFQs } from "./pages/vendor/rfqs";
 import { VendorQuotes } from "./pages/vendor/quotes";
@@ -192,6 +193,14 @@ export const router = createBrowserRouter([
     element: (
       <ProtectedRoute requiredRole="company">
         <CompanyAITools />
+      </ProtectedRoute>
+    ),
+  },
+  {
+    path: "/company/agent",
+    element: (
+      <ProtectedRoute requiredRole="company">
+        <AgentDashboard />
       </ProtectedRoute>
     ),
   },
